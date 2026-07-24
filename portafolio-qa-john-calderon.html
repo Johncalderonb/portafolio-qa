@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio QA — John Faver Calderón Barragán</title>
+<style>
+  :root{--blue:#1F4E79;--blue-mid:#2E75B6;--blue-light:#D6E4F0;--teal:#00B0A0;--gray:#555;--light:#F8F9FA;--white:#fff;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#F0F4F8;color:var(--gray);line-height:1.6;}
+  .header{background:linear-gradient(135deg,var(--blue),var(--blue-mid));color:white;padding:48px 24px;text-align:center;}
+  .header h1{font-size:2rem;font-weight:700;margin-bottom:8px;}
+  .header p{font-size:1rem;opacity:.9;margin-bottom:16px;}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
+  .badge{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:4px 14px;font-size:.8rem;}
+  .links{margin-top:16px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+  .links a{background:white;color:var(--blue);padding:8px 18px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.85rem;}
+  .container{max-width:900px;margin:0 auto;padding:32px 16px;}
+  .section-title{font-size:1.1rem;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.5px;border-bottom:3px solid var(--teal);padding-bottom:8px;margin:40px 0 20px;}
+  .project-card{background:white;border-radius:12px;overflow:hidden;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.08);}
+  .project-header{background:var(--blue);color:white;padding:20px 24px;}
+  .project-header h3{font-size:1.05rem;margin-bottom:4px;}
+  .project-header .meta{font-size:.8rem;opacity:.8;}
+  .project-body{padding:24px;}
+  .project-body p{margin-bottom:12px;font-size:.92rem;}
+  .cases-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.82rem;}
+  .cases-table th{background:var(--blue);color:white;padding:8px 10px;text-align:left;}
+  .cases-table td{padding:7px 10px;border-bottom:1px solid #E8EDF2;}
+  .cases-table tr:nth-child(even){background:var(--light);}
+  .tag-pass::before{content:"✅ ";}
+  .tag-neg::before{content:"❌ ";}
+  .tag-edge::before{content:"⚠️ ";}
+  .bug-card{background:var(--light);border-left:4px solid;border-radius:6px;padding:14px 16px;margin:12px 0;font-size:.88rem;}
+  .bug-med{border-color:#F4B942;}
+  .bug-low{border-color:#70AD47;}
+  .bug-title{font-weight:700;margin-bottom:6px;}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;}
+  .tag{background:var(--blue-light);color:var(--blue);border-radius:20px;padding:3px 12px;font-size:.78rem;font-weight:600;}
+  .results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0;}
+  .result-box{background:var(--blue-light);border-radius:8px;padding:14px;text-align:center;}
+  .result-box .num{font-size:1.6rem;font-weight:700;color:var(--blue);}
+  .result-box .lbl{font-size:.75rem;color:var(--gray);}
+  .decisions{background:#E8F5E9;border-radius:8px;padding:16px;margin:14px 0;}
+  .decisions h4{color:#2E7D32;margin-bottom:10px;font-size:.9rem;}
+  .decisions ul{padding-left:18px;font-size:.88rem;}
+  .decisions ul li{margin-bottom:6px;}
+  .github-link{display:inline-block;background:var(--blue);color:white;padding:8px 18px;border-radius:6px;text-decoration:none;font-size:.82rem;margin-top:12px;}
+  .github-link:hover{background:var(--blue-mid);}
+  .footer{background:var(--blue);color:white;text-align:center;padding:32px 16px;margin-top:48px;}
+  .footer a{color:var(--blue-light);}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🧪 Portafolio QA — John Faver Calderón Barragán</h1>
+  <p>QA Engineer Junior · Colombia 🇨🇴</p>
+  <div class="badges">
+    <span class="badge">Testing Manual</span>
+    <span class="badge">API Testing</span>
+    <span class="badge">Selenium · Pytest</span>
+    <span class="badge">Postman · Jira</span>
+    <span class="badge">JavaScript</span>
+  </div>
+  <div class="links">
+    <a href="https://github.com/Johncalderonb" target="_blank">GitHub →</a>
+    <a href="https://linkedin.com/in/john-calderonb" target="_blank">LinkedIn →</a>
+    <a href="mailto:johncalderonb@outlook.com">Contacto →</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <p class="section-title">Sobre mí</p>
+  <p>Soy QA Engineer Junior formado en <strong>TripleTen</strong> con conocimientos en pruebas manuales, API testing y automatización. También estudio programación de software en <strong>Campuslands</strong>. Me especializo en encontrar defectos antes de que lleguen al usuario, documentarlos con claridad y pensar siempre en el riesgo real para el negocio.</p>
+
+  <p class="section-title">Proyectos QA</p>
+
+  <!-- PROYECTO 1 -->
+  <div class="project-card">
+    <div class="project-header">
+      <h3>📱 Proyecto 1 — Rappi Colombia: Flujo de Registro y Login</h3>
+      <div class="meta">Testing Manual · App real de producción · Rappi Colombia</div>
+    </div>
+    <div class="project-body">
+      <p><strong>¿Por qué este producto?</strong> Rappi tiene millones de usuarios en Colombia. Un defecto en el registro impide que el usuario realice su primera compra — impacto directo en ingresos. Elegí esta app para demostrar QA aplicado a un producto real con usuarios reales.</p>
+      <p><strong>Objetivo:</strong> Verificar que los flujos de registro y login funcionan correctamente bajo condiciones normales, límite y negativas.</p>
+
+      <table class="cases-table">
+        <tr><th>ID</th><th>Escenario</th><th>Tipo</th><th>Resultado esperado</th></tr>
+        <tr><td>TC-REG-001</td><td>Registro con datos válidos completos</td><td class="tag-pass">Positivo</td><td>Usuario creado, redirección a home</td></tr>
+        <tr><td>TC-REG-002</td><td>Email con formato inválido (sin @)</td><td class="tag-neg">Negativo</td><td>Mensaje: "Ingresa un email válido"</td></tr>
+        <tr><td>TC-REG-003</td><td>Email ya registrado</td><td class="tag-neg">Negativo</td><td>Mensaje de cuenta existente</td></tr>
+        <tr><td>TC-REG-004</td><td>Contraseña menor a 8 caracteres</td><td class="tag-neg">Negativo</td><td>Error de longitud mínima</td></tr>
+        <tr><td>TC-REG-005</td><td>Formulario enviado con campos vacíos</td><td class="tag-neg">Negativo</td><td>Errores de campo requerido</td></tr>
+        <tr><td>TC-REG-006</td><td>Email con espacios al inicio y final</td><td class="tag-edge">Edge</td><td>Sistema trimea o muestra error</td></tr>
+        <tr><td>TC-LOG-001</td><td>Login con credenciales correctas</td><td class="tag-pass">Positivo</td><td>Acceso exitoso al home</td></tr>
+        <tr><td>TC-LOG-002</td><td>Contraseña incorrecta</td><td class="tag-neg">Negativo</td><td>Mensaje de credenciales inválidas</td></tr>
+        <tr><td>TC-LOG-003</td><td>Login en mobile 375px (Chrome)</td><td class="tag-pass">Responsive</td><td>Formulario usable sin scroll horizontal</td></tr>
+      </table>
+
+      <div class="bug-card bug-med">
+        <div class="bug-title">🐛 BUG-001 — MEDIO | Campo email acepta espacios sin validar</div>
+        <p><strong>Pasos:</strong> Ir a rappi.com.co → Regístrate → Ingresar <code>" usuario@correo.com "</code> (con espacio) → Crear cuenta</p>
+        <p><strong>Esperado:</strong> Error o trim automático · <strong>Actual:</strong> Registro completo con email mal formateado</p>
+      </div>
+      <div class="bug-card bug-low">
+        <div class="bug-title">🐛 BUG-002 — BAJO | Mensaje de error desaparece al refocus del campo contraseña</div>
+        <p><strong>Pasos:</strong> Ingresar contraseña corta → hacer clic fuera → hacer clic de nuevo en el campo</p>
+        <p><strong>Esperado:</strong> Error persiste hasta que la contraseña sea válida · <strong>Actual:</strong> El mensaje desaparece al refocus</p>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-box"><div class="num">14</div><div class="lbl">Casos diseñados</div></div>
+        <div class="result-box"><div class="num">14</div><div class="lbl">Casos ejecutados</div></div>
+        <div class="result-box"><div class="num">2</div><div class="lbl">Bugs encontrados</div></div>
+        <div class="result-box"><div class="num">0</div><div class="lbl">Bloqueadores</div></div>
+      </div>
+
+      <div class="tags">
+        <span class="tag">Testing Manual</span><span class="tag">Partición de equivalencia</span>
+        <span class="tag">Valores límite</span><span class="tag">Responsive</span><span class="tag">Chrome DevTools</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROYECTO 2 -->
+  <div class="project-card">
+    <div class="project-header">
+      <h3>🔌 Proyecto 2 — JSONPlaceholder: API Testing con Postman</h3>
+      <div class="meta">API Testing · REST · Proyecto independiente · API pública real</div>
+    </div>
+    <div class="project-body">
+      <p><strong>¿Por qué esta API?</strong> JSONPlaceholder es una API real, pública y estable. Diseñé mi propia colección desde cero, sin guía externa, eligiendo qué probar y por qué — la misma decisión que haría sobre la API de un cliente real.</p>
+      <p><strong>Objetivo:</strong> Validar que los endpoints responden correctamente a solicitudes válidas, inválidas y edge cases.</p>
+
+      <table class="cases-table">
+        <tr><th>ID</th><th>Endpoint</th><th>Escenario</th><th>Status esperado</th><th>Resultado</th></tr>
+        <tr><td>API-001</td><td>GET /posts</td><td>Todos los posts</td><td>200 OK</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-002</td><td>GET /posts/1</td><td>Post por ID válido</td><td>200 OK</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-003</td><td>GET /posts/9999</td><td>ID inexistente</td><td>404 Not Found</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-004</td><td>GET /posts/-1</td><td>ID negativo</td><td>404 Not Found</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-005</td><td>GET /posts/abc</td><td>ID de texto</td><td>404 Not Found</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-006</td><td>POST /posts</td><td>Body válido</td><td>201 Created</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-007</td><td>POST /posts</td><td>Body vacío {}</td><td>400 Bad Request</td><td class="tag-edge">⚠️ OBS</td></tr>
+        <tr><td>API-008</td><td>DELETE /posts/1</td><td>Post existente</td><td>200 OK</td><td class="tag-pass">PASS</td></tr>
+        <tr><td>API-009</td><td>DELETE /posts/9999</td><td>Post inexistente</td><td>404 Not Found</td><td class="tag-edge">⚠️ OBS</td></tr>
+      </table>
+
+      <div class="bug-card bug-low">
+        <div class="bug-title">⚠️ OBS-001 | POST con body vacío retorna 201 (en producción sería defecto)</div>
+        <p>El endpoint acepta body <code>{}</code> sin campos obligatorios y retorna 201 Created. En una API de producción esto permitiría crear recursos sin datos válidos — ausencia de validación de campos requeridos en servidor.</p>
+      </div>
+      <div class="bug-card bug-low">
+        <div class="bug-title">⚠️ OBS-002 | DELETE de recurso inexistente retorna 200 en lugar de 404</div>
+        <p>Oculta errores al cliente: el consumidor cree que eliminó algo que nunca existió. En producción esto genera inconsistencias de estado difíciles de depurar.</p>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-box"><div class="num">9</div><div class="lbl">Casos ejecutados</div></div>
+        <div class="result-box"><div class="num">7</div><div class="lbl">PASS</div></div>
+        <div class="result-box"><div class="num">2</div><div class="lbl">Observaciones</div></div>
+        <div class="result-box"><div class="num">3</div><div class="lbl">Endpoints cubiertos</div></div>
+      </div>
+
+      <div class="tags">
+        <span class="tag">Postman</span><span class="tag">REST</span><span class="tag">HTTP</span>
+        <span class="tag">JSON</span><span class="tag">Status Codes</span><span class="tag">Edge cases</span>
+      </div>
+      <a class="github-link" href="https://github.com/Johncalderonb/qa-project-Urban-Grocers-app-es" target="_blank">Ver colección API en GitHub →</a>
+    </div>
+  </div>
+
+  <!-- PROYECTO 3 -->
+  <div class="project-card">
+    <div class="project-header">
+      <h3>🚌 Proyecto 3 — KidGo: QA Testing sobre mi propia aplicación</h3>
+      <div class="meta">Testing Manual · White-box · Campuslands · JavaScript · Proyecto propio</div>
+    </div>
+    <div class="project-body">
+      <p><strong>¿Por qué este proyecto?</strong> Probé mi propio código con ojos de QA — la prueba más honesta posible. No puedo "defender" decisiones de diseño que no sabía que eran defectuosas. KidGo es una app web de gestión de transporte escolar con login por roles, CRUD, Web Components y consumo de API real.</p>
+
+      <table class="cases-table">
+        <tr><th>ID</th><th>Módulo</th><th>Escenario</th><th>Tipo</th></tr>
+        <tr><td>TC-AUTH-001</td><td>Login</td><td>Login correcto (admin)</td><td class="tag-pass">Positivo</td></tr>
+        <tr><td>TC-AUTH-003</td><td>Login</td><td>Contraseña incorrecta</td><td class="tag-neg">Negativo</td></tr>
+        <tr><td>TC-AUTH-004</td><td>Login</td><td>Usuario en mayúsculas (ADMIN)</td><td class="tag-edge">Edge</td></tr>
+        <tr><td>TC-AUTH-005</td><td>Login</td><td>Espacios antes del usuario</td><td class="tag-edge">Edge</td></tr>
+        <tr><td>TC-RUT-001</td><td>Rutas</td><td>Crear ruta con datos válidos</td><td class="tag-pass">Positivo</td></tr>
+        <tr><td>TC-RUT-003</td><td>Rutas</td><td>Nombre de solo espacios "   "</td><td class="tag-neg">Negativo</td></tr>
+        <tr><td>TC-RUT-007</td><td>Rutas</td><td>Recargar página — persiste ruta</td><td class="tag-pass">Persistencia</td></tr>
+        <tr><td>TC-BUS-003</td><td>Buscador</td><td>Buscar en mayúsculas</td><td class="tag-pass">Positivo</td></tr>
+      </table>
+
+      <div class="bug-card bug-med">
+        <div class="bug-title">🐛 BUG-001 — MEDIO | Login no normaliza espacios ni mayúsculas</div>
+        <p><strong>Causa raíz en código:</strong> <code>u.usuario === usuario</code> — comparación exacta sin <code>trim()</code> ni <code>toLowerCase()</code>. Si escribes <code>Admin</code> o <code>" admin"</code> el login falla aunque las credenciales sean correctas.</p>
+        <p><strong>Inconsistencia:</strong> Los formularios de rutas/estudiantes sí usan <code>.trim()</code> pero el login no.</p>
+      </div>
+
+      <div class="decisions">
+        <h4>🧠 Decisiones QA clave</h4>
+        <ul>
+          <li>Revisé el código fuente para confirmar la causa raíz exacta del bug (prueba white-box)</li>
+          <li>Señalé la inconsistencia entre módulos del mismo proyecto — criterio de arquitectura, no solo feature</li>
+          <li>Probé la persistencia de LocalStorage recargando la página deliberadamente — invisible sin probarlo explícitamente</li>
+        </ul>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-box"><div class="num">18</div><div class="lbl">Casos diseñados</div></div>
+        <div class="result-box"><div class="num">1</div><div class="lbl">Bug encontrado</div></div>
+        <div class="result-box"><div class="num">4</div><div class="lbl">Módulos cubiertos</div></div>
+      </div>
+
+      <div class="tags">
+        <span class="tag">JavaScript</span><span class="tag">Chrome DevTools</span>
+        <span class="tag">LocalStorage</span><span class="tag">White-box testing</span><span class="tag">Web Components</span>
+      </div>
+      <a class="github-link" href="https://github.com/Johncalderonb/Proyecto-final-Javascript" target="_blank">Ver repositorio KidGo →</a>
+    </div>
+  </div>
+
+  <p class="section-title">Proyectos de Automatización</p>
+  <div class="project-card">
+    <div class="project-body" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+      <div>
+        <h4 style="color:var(--blue);margin-bottom:10px;">🤖 Urban Routes — Selenium + POM</h4>
+        <p style="font-size:.88rem;">Automatización end-to-end del flujo de pedido de taxi: 7 escenarios encadenados, recuperación de SMS por CDP, Page Object Model.</p>
+        <div class="tags" style="margin-top:10px;">
+          <span class="tag">Python</span><span class="tag">Selenium</span><span class="tag">Pytest</span><span class="tag">CDP</span>
+        </div>
+        <a class="github-link" href="https://github.com/Johncalderonb/qa-project-Urban-Routes-es" target="_blank" style="font-size:.78rem;margin-top:10px;">Ver en GitHub →</a>
+      </div>
+      <div>
+        <h4 style="color:var(--blue);margin-bottom:10px;">🔌 Urban Grocers — API Automation</h4>
+        <p style="font-size:.88rem;">9 casos automatizados con Pytest para validar reglas del campo name: positivos, negativos y valores límite. Bug confirmado: acepta booleanos.</p>
+        <div class="tags" style="margin-top:10px;">
+          <span class="tag">Python</span><span class="tag">Pytest</span><span class="tag">Requests</span>
+        </div>
+        <a class="github-link" href="https://github.com/Johncalderonb/qa-project-Urban-Grocers-app-es" target="_blank" style="font-size:.78rem;margin-top:10px;">Ver en GitHub →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p><strong>John Faver Calderón Barragán</strong> · QA Engineer Junior · Colombia 🇨🇴</p>
+  <p style="margin-top:8px;font-size:.85rem;">
+    <a href="https://github.com/Johncalderonb">GitHub</a> ·
+    <a href="https://linkedin.com/in/john-calderonb">LinkedIn</a> ·
+    <a href="mailto:johncalderonb@outlook.com">johncalderonb@outlook.com</a>
+  </p>
+</div>
+
+</body>
+</html>
